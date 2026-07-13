@@ -26,13 +26,13 @@ Digital-Clock/
 ├── index.html
 ├── style.css
 ├── script.js
-├── output.png
+├── output(4)..png
 └── README.md
 ```
 
 ## Screenshot
 
-![Digital Clock](output (4).png)
+![Digital Clock](output(4).png)
 
 ## How to Run
 
