@@ -32,7 +32,7 @@ Digital-Clock/
 
 ## Screenshot
 
-![Digital Clock](output%20(4).png)
+![Digital Clock](output(4).png)
 
 ## How to Run
 
